@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+    <main class="bg-white w-full max-w-md rounded-2xl shadow-md p-6 space-y-5">
+      <div class="flex items-center justify-between">
+        <h1 class="text-xl font-bold text-slate-800">My Todo List</h1>
+        <span
+          id="item-counter"
+          class="text-sm font-medium bg-indigo-50 text-indigo-600 px-3 py-1 rounded-full"
+        >
+          0 items
+        </span>
+      </div>
+
+      <div class="flex gap-2">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Add a new task..."
+          class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500"
+        />
+        <button
+          id="add-btn"
+          class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition"
+        >
+          Add
+        </button>
+      </div>
+
+      <div>
+        <input
+          id="filter-input"
+          type="text"
+          placeholder="Filter tasks..."
+          class="w-full border border-slate-200 bg-slate-50 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-indigo-500"
+        />
+      </div>
+
+      <ul id="todo-list" class="space-y-2"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
